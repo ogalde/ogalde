@@ -109,7 +109,7 @@ def leer_opcion():
 
 
 def main():
-    nombre[]
+    nombre = []
     while True:
         mostrar_menu()
         opcion = leer_opcion()
